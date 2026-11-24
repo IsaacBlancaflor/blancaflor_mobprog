@@ -1,0 +1,3 @@
+# blancaflor_mobprog
+
+Overall, the installation process for me was easy due to having already installed the Flutter SDK, as well as the other prerequisites. In terms of utilizing the SDK, it's also a great help that Flutter and Visual Studio Code has already an easy connection. For example, I remember already installing Flutter through the extensions tab, making the installation process easier. Also, for issues, its mostly about visual studio dependencies that weren't installed yet, but overall it was still a smooth process after analyzing flutter doctor output. That said, this activity is a great refresher on installing similar extensions or SDKs when using it in more professional scenarios.
