@@ -5,10 +5,13 @@ version: 0.1.0+1
 
 environment:
   sdk: ^3.12.2
+  
 
 dependencies:
   flutter:
     sdk: flutter
+    # important!
+  flutter_screenutil: ^5.9.3
 
 dev_dependencies:
   flutter_test:
@@ -17,3 +20,7 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/icons/
+    - assets/images/
+
